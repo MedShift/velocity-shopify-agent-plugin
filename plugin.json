@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "velocity-for-shopify",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Manage sales reps, teams, customer ownership, and commissions in Velocity for your Shopify store.",
   "author": {
     "name": "MedShift",
@@ -22,7 +22,7 @@
       "interface": {
         "displayName": "Velocity for Shopify",
         "shortDescription": "Manage reps and commissions",
-        "longDescription": "Velocity is a Shopify app for B2B brands that sell through sales reps: manufacturers, distributors, and wholesalers whose field and inside reps manage accounts and place orders. Velocity calculates commission on every order. It pays reps by account ownership or by territory, and pays each manager above them on the team.\n\nWith Velocity for Shopify, ChatGPT can manage your sales team:\n- Reps: add, update, enable, or disable reps.\n- Rep Portal access: give reps a portal login, change what they can see, or remove access.\n- Teams: get the rep and manager structure of each team.\n- Account ownership: assign Shopify customers, companies, and locations to reps.\n- Commissions: find commissions by rep, order, or date range.\n\nVelocity identifies customers, companies, locations, and orders by their Shopify IDs. Connect Shopify to look up their names.\n\nRequires the Velocity Premium plan: https://apps.shopify.com/velocity-commission-maps",
+        "longDescription": "Velocity is a Shopify app for B2B brands that sell through sales reps: manufacturers, distributors, and wholesalers whose field and inside reps manage accounts and place orders. Velocity calculates commission on every order. It pays reps by account ownership or by territory, and pays each manager above them on the team.\n\nWith Velocity for Shopify, ChatGPT can manage your sales team:\n- Reps: add, update, enable, or disable reps.\n- Rep Portal access: give reps a portal login, change what they can see, or remove access.\n- Teams: get the rep and manager structure of each team.\n- Account ownership: assign Shopify customers, companies, and locations to reps.\n- Commission programs: create programs, link them to teams, and set their products and commission rules.\n- Commissions: find commissions by rep, order, or date range.\n\nVelocity identifies customers, companies, locations, and orders by their Shopify IDs. Connect Shopify to look up their names.\n\nRequires the Velocity Premium plan: https://apps.shopify.com/velocity-commission-maps",
         "developerName": "MedShift",
         "category": "Productivity",
         "websiteURL": "https://velocity.medshift.com/velocity-commerce/",
@@ -53,6 +53,12 @@
               "prompt": "Show the reps and managers on my first team.",
               "tools_triggered": "teams_list, teams_hierarchy_list",
               "expected_behavior": "Shows the team's rep levels, with each rep under their manager."
+            },
+            {
+              "description": "List commission programs",
+              "prompt": "What commission programs do I have, and which team is each one on?",
+              "tools_triggered": "commission_programs_list",
+              "expected_behavior": "Lists each commission program by name with its team."
             },
             {
               "description": "Find commissions by date range",
@@ -93,7 +99,7 @@
         }
       },
       "publication": {
-        "release_notes": "The assistant now asks which permissions to give a rep before it creates a Rep Portal login."
+        "release_notes": "The assistant can now create commission programs, link them to teams, and set their products and commission rules."
       }
     }
   }

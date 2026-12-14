@@ -18,6 +18,7 @@ Find **Velocity for Shopify** in the Claude directory or the ChatGPT plugin dire
 - **Rep Portal access**: give reps a portal login, change what they can see, or remove access.
 - **Teams**: get the rep and manager structure of each team.
 - **Account ownership**: assign Shopify customers, companies, and locations to reps.
+- **Commission programs**: create programs, link them to teams, and set their products and commission rules.
 - **Commissions**: find commissions by rep, order, or date range.
 
 Connect Shopify in the same AI assistant to find customer, company, and order names and IDs.
@@ -28,6 +29,7 @@ Connect Shopify in the same AI assistant to find customer, company, and order na
 - "Which rep owns this company, and who is their manager?"
 - "Move all of Alex's accounts to Jordan."
 - "Show Jane Smith's commissions for last month."
+- "What rate does each rep level earn on the Consumables program?"
 
 ## Requirements
 
