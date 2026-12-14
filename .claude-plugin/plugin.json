@@ -1,8 +1,8 @@
 {
   "name": "velocity-for-shopify",
   "displayName": "Velocity for Shopify",
-  "version": "1.1.0",
-  "description": "Manage sales reps, teams, customer ownership, and commissions in Velocity for your Shopify store.",
+  "version": "1.1.1",
+  "description": "Manage sales reps, teams, customer ownership, and commissions in Velocity for your Shopify store. Velocity is a Shopify app for B2B brands that sell through sales reps, and it calculates commission on every order. Use this plugin to add and update reps, give reps Rep Portal access, assign customers and companies to reps, set up commission programs, and find commissions by rep, order, or date range.",
   "author": {
     "name": "MedShift",
     "email": "support@medshift.com",
@@ -10,8 +10,14 @@
   },
   "homepage": "https://velocity.medshift.com/velocity-commerce/",
   "license": "LicenseRef-Proprietary",
-  "keywords": ["shopify", "b2b", "sales-reps", "commission", "velocity"],
-  "icon": "./assets/logo.png",
+  "keywords": [
+    "shopify",
+    "b2b",
+    "sales-reps",
+    "commission",
+    "velocity"
+  ],
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://api-docs.velocity.shop/guides/velocity-mcp",
   "supportUrl": "https://docs.medshift.com/velocity-commission-maps/en/",
   "privacyPolicyUrl": "https://velocity.medshift.com/privacy-policy/",

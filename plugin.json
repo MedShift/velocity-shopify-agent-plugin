@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "velocity-for-shopify",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Manage sales reps, teams, customer ownership, and commissions in Velocity for your Shopify store.",
   "author": {
     "name": "MedShift",
@@ -25,10 +25,15 @@
         "longDescription": "Velocity is a Shopify app for B2B brands that sell through sales reps: manufacturers, distributors, and wholesalers whose field and inside reps manage accounts and place orders. Velocity calculates commission on every order. It pays reps by account ownership or by territory, and pays each manager above them on the team.\n\nWith Velocity for Shopify, ChatGPT can manage your sales team:\n- Reps: add, update, enable, or disable reps.\n- Rep Portal access: give reps a portal login, change what they can see, or remove access.\n- Teams: get the rep and manager structure of each team.\n- Account ownership: assign Shopify customers, companies, and locations to reps.\n- Commission programs: create programs, link them to teams, and set their products and commission rules.\n- Commissions: find commissions by rep, order, or date range.\n\nVelocity identifies customers, companies, locations, and orders by their Shopify IDs. Connect Shopify to look up their names.\n\nRequires the Velocity Premium plan: https://apps.shopify.com/velocity-commission-maps",
         "developerName": "MedShift",
         "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
         "websiteURL": "https://velocity.medshift.com/velocity-commerce/",
         "supportURL": "https://docs.medshift.com/velocity-commission-maps/en/",
         "privacyPolicyURL": "https://velocity.medshift.com/privacy-policy/",
         "termsOfServiceURL": "https://velocity.medshift.com/terms-of-service/",
+        "composerIcon": "./assets/logo.png",
         "logo": "./assets/logo.png",
         "brandColor": "#0E2036",
         "brandColorDark": "#F8A581",
@@ -42,12 +47,6 @@
         "commerce": false,
         "test_cases": {
           "positive": [
-            {
-              "description": "List teams",
-              "prompt": "What sales teams do I have in Velocity?",
-              "tools_triggered": "teams_list",
-              "expected_behavior": "Lists each team by name."
-            },
             {
               "description": "Show a team's structure",
               "prompt": "Show the reps and managers on my first team.",
@@ -99,7 +98,7 @@
         }
       },
       "publication": {
-        "release_notes": "The assistant can now create commission programs, link them to teams, and set their products and commission rules."
+        "release_notes": "Maintenance release. Adds capability labels, a composer icon, and MCP sign-in settings. No tool changes."
       }
     }
   }

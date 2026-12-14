@@ -3,7 +3,20 @@
   "mcpServers": {
     "velocity": {
       "type": "streamable-http",
-      "url": "https://api.velocity.shop/mcp"
+      "url": "https://api.velocity.shop/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://api.velocity.shop/oauth/authorize/",
+            "tokenUrl": "https://api.velocity.shop/oauth/token/",
+            "registrationUrl": "https://api.velocity.shop/oauth/register/",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
     }
   }
 }

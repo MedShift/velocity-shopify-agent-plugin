@@ -22,6 +22,6 @@ jobs:
           if gh release view "v$version" > /dev/null 2>&1; then
             exit 0
           fi
-          zip -r "claude-$version.zip" .claude-plugin .mcp.json README.md assets skills
+          zip -r "claude-$version.zip" .claude-plugin .mcp.json README.md skills
           zip -r "chatgpt-$version.zip" plugin.json mcp.json assets skills
           gh release create "v$version" "claude-$version.zip" "chatgpt-$version.zip" --target "$GITHUB_SHA" --title "v$version"

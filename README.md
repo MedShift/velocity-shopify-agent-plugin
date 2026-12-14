@@ -9,8 +9,8 @@ reps by account ownership or by territory, and pays each manager above them on t
 
 ## Install
 
-Find **Velocity for Shopify** in the Claude directory or the ChatGPT plugin directory. For other MCP clients, see the
-[setup guide](https://api-docs.velocity.shop/guides/velocity-mcp).
+Find **Velocity for Shopify** in the Claude directory or the ChatGPT and Codex plugin directory. For other MCP clients,
+see the [setup guide](https://api-docs.velocity.shop/guides/velocity-mcp).
 
 ## What you can do
 
